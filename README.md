@@ -101,13 +101,15 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Parcels App Agentic Access](https://apis.io/agentic-access/parcelsapp/parcelsapp-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [AccountInfo](https://apis.io/schemas/parcelsapp/parcelsapp-account-info/)
 - [CreateTrackingRequest](https://apis.io/schemas/parcelsapp/parcelsapp-create-tracking-request/)
 - [DeliveryEstimateCarrierSearchResponse](https://apis.io/schemas/parcelsapp/parcelsapp-delivery-estimate-carrier-search-response/)
 - [DeliveryEstimateRequest](https://apis.io/schemas/parcelsapp/parcelsapp-delivery-estimate-request/)
+- [ErrorResponse](https://apis.io/schemas/parcelsapp/parcelsapp-error-response/)
 - [TrackingCarrierCatalogResponse](https://apis.io/schemas/parcelsapp/parcelsapp-tracking-carrier-catalog-response/)
 - [TrackingResponse](https://apis.io/schemas/parcelsapp/parcelsapp-tracking-response/)
 - [WebhookPayload](https://apis.io/schemas/parcelsapp/parcelsapp-webhook-payload/)
