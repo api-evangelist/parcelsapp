@@ -72,15 +72,22 @@ Parcels App (parcelsapp.com) is a universal parcel tracking service that tracks 
 
 Everything profiled for Parcels App is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/parcelsapp/](https://apis.io/providers/parcelsapp/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
-- [Parcels App Account API](https://apis.io/apis/parcelsapp/parcelsapp-account-api/) — Subscription usage and account limits
-- [Parcels App Tracking API](https://apis.io/apis/parcelsapp/parcelsapp-tracking-api/) — Create tracking requests and read results
 - [Parcels App Webhooks API](https://apis.io/apis/parcelsapp/parcelsapp-webhooks-api/) — Callbacks sent to your `webhookUrl` when tracking progresses or completes. Pass `webhookUrl` in `POST /shipments/tracking`; Parcels sends JSON `POST`…
+- [Parcels App Account API](https://apis.io/apis/parcelsapp/parcelsapp-account-api/) — Subscription usage and account limits
+- [Parcels App Delivery Estimates API](https://apis.io/apis/parcelsapp/parcelsapp-delivery-estimates-api/) — Estimate total or remaining delivery time from completed journeys. Start with carrier, transport mode, origin country, and destination country; add route…
+- [Parcels App Tracking API](https://apis.io/apis/parcelsapp/parcelsapp-tracking-api/) — Create tracking requests and read results
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Parcelsapp Webhooks](https://apis.io/asyncapis/parcelsapp/parcelsapp-webhooks/)
 
 #### MCP servers (1)
 
@@ -92,7 +99,24 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Parcelsapp Agentic Access](https://apis.io/agentic-access/parcelsapp/parcelsapp-agentic-access/)
+- [Parcels App Agentic Access](https://apis.io/agentic-access/parcelsapp/parcelsapp-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateTrackingRequest](https://apis.io/schemas/parcelsapp/parcelsapp-create-tracking-request/)
+- [DeliveryEstimateCarrierSearchResponse](https://apis.io/schemas/parcelsapp/parcelsapp-delivery-estimate-carrier-search-response/)
+- [DeliveryEstimateRequest](https://apis.io/schemas/parcelsapp/parcelsapp-delivery-estimate-request/)
+- [TrackingCarrierCatalogResponse](https://apis.io/schemas/parcelsapp/parcelsapp-tracking-carrier-catalog-response/)
+- [TrackingResponse](https://apis.io/schemas/parcelsapp/parcelsapp-tracking-response/)
+- [WebhookPayload](https://apis.io/schemas/parcelsapp/parcelsapp-webhook-payload/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Parcelsapp Context](https://apis.io/jsonld/parcelsapp/parcelsapp-context/)
 
 #### Collections (4)
 
@@ -103,29 +127,36 @@ Postman and Open Collection request collections.
 - [Parcels Account Tracking API](https://apis.io/collections/parcelsapp/open-parcelsapp-tracking-api/)
 - [Parcels Account Webhooks API](https://apis.io/collections/parcelsapp/open-parcelsapp-webhooks-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Parcels App API Rules](https://apis.io/rules/parcelsapp/parcelsapp-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Parcelsapp Domain Security](https://apis.io/security/parcelsapp/parcelsapp-domain-security/)
+- [Parcels App Authentication](https://apis.io/security/parcelsapp/parcelsapp-authentication/)
+- [Parcels App Domain Security](https://apis.io/security/parcelsapp/parcelsapp-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Parcelsapp Plans Pricing](https://apis.io/plans/parcelsapp/parcelsapp-plans-pricing/)
+- [Parcels App Plans Pricing](https://apis.io/plans/parcelsapp/parcelsapp-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Parcelsapp Rate Limits](https://apis.io/rate-limits/parcelsapp/parcelsapp-rate-limits/)
+- [Parcels App Rate Limits](https://apis.io/rate-limits/parcelsapp/parcelsapp-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Parcelsapp Finops](https://apis.io/finops/parcelsapp/parcelsapp-finops/)
+- [Parcels App Finops](https://apis.io/finops/parcelsapp/parcelsapp-finops/)
 
 ## Where to find this API
 
@@ -133,24 +164,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://parcelsapp.com)
 - [Documentation](https://parcelsapp.com/api-docs/)
+- [API reference](https://parcelsapp.com/api-docs)
 - [Pricing](https://parcelsapp.com/pricing-api)
 - [Blog](https://parcelsapp.com/blog)
 - [Terms of service](https://parcelsapp.com/terms-api)
+- [Privacy policy](https://parcelsapp.com/en/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 28.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 47.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 75.0 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 31.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,8 +208,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 8.3** — Telecommunications
+**Regulatory alignment 3.3** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/parcelsapp/](https://apis.io/providers/parcelsapp/).
 
